@@ -1,0 +1,43 @@
+﻿# Python
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Model files
+results/
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Datasets and audio
+dataset/
+audio/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+
+# Hugging Face cache
+.cache/
+huggingface/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+hf_cache/
